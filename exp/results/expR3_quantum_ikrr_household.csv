@@ -1,0 +1,2 @@
+Method,Dataset,RMSE,R2,Time_sec,hhl_eps,n_qubits,length_scale,beta,lambda_reg,n_reweight,reweight_delta
+IKRR (quantum kernel),household,0.2775224385578398,0.9265989321774624,0.45490241050720215,0.01,10,2.0,0.05,1e-05,2,0.001

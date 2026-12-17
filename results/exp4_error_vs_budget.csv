@@ -1,0 +1,11 @@
+protocol,budget_per_est,rmse,total_queries
+direct Hadamard sampling,1,0.5119561785330121,256
+direct Hadamard sampling,4,0.23704913366397995,1024
+direct Hadamard sampling,16,0.11849903073329834,4096
+direct Hadamard sampling,64,0.060839826186846524,16384
+direct Hadamard sampling,256,0.03088847080787964,65536
+QAE scaling model,1,0.96614295952367,256
+QAE scaling model,4,0.24868105476999045,1024
+QAE scaling model,16,0.06044618049523211,4096
+QAE scaling model,64,0.01468113868179435,16384
+QAE scaling model,256,0.003655266699377403,65536

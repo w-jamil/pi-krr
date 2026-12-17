@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+household_power_consumption.txt
+household_power.zip
+data/household_power_consumption.txt
+exp/data/household_power_consumption.txt

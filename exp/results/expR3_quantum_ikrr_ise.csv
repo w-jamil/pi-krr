@@ -1,0 +1,2 @@
+Method,Dataset,RMSE,R2,Time_sec,hhl_eps,n_qubits,length_scale,beta,lambda_reg,n_reweight,reweight_delta
+IKRR (quantum kernel),ise,0.2937910654347136,0.8554322135143462,0.02245616912841797,0.01,8,70.0,0.02,0.0005,2,0.001
